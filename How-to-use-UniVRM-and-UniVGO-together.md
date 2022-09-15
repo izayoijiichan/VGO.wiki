@@ -1,0 +1,121 @@
+## 1. Combination list
+
+The version combinations are as follows.
+
+|UniVRM|min UniVGO|min Unity|Result|
+|:---:|:---:|:---:|:---:|
+|0.66.0|2.4.4|2019.4|OK|
+|0.68.2|2.4.4|2019.4|OK|
+|0.70.0|2.4.4|2019.4|OK|
+|0.71.0|2.4.4|2019.4|OK|
+|0.72.0|2.4.5|2019.4|OK|
+|0.73.0|2.4.5|2019.4|OK|
+|0.74.0|2.4.5|2019.4|OK|
+|0.75.0|2.4.5|2019.4|OK|
+|0.76.0|2.4.5|2019.4|(OK)|
+|0.77.0|2.4.5|2019.4|(OK)|
+|0.78.0|2.4.5|2019.4|(OK)|
+|0.79.0|2.4.5|2019.4|(OK)|
+|0.80.0|2.4.5|2019.4|(OK)|
+|0.81.0|2.4.5|2019.4|OK|
+|0.82.0|2.4.5|2019.4|OK|
+|0.83.0|2.4.5|2019.4|OK|
+|0.84.0|2.4.5|2019.4|OK|
+|0.85.0|2.4.5|2019.4|OK|
+|0.86.0|2.4.5|2019.4|OK|
+|0.87.0|2.4.5|2019.4|OK|
+|0.88.0|2.4.5|2019.4|OK|
+|0.89.0|2.4.5|2019.4|OK|
+|0.90.0|2.4.5|2019.4|OK|
+|0.91.0|2.4.5|2019.4|OK|
+|0.92.0|2.4.5|2019.4|OK|
+|0.93.0|2.4.5|2019.4|OK|
+|0.94.0|2.4.5|2019.4|OK|
+|0.95.1|2.4.5|2019.4|OK|
+|0.96.2|2.4.5|2019.4|OK|
+|0.97.0|2.4.5|2019.4|OK|
+|0.98.0|2.4.5|2019.4|OK|
+|0.99.4|2.4.5|2019.4|OK|
+|0.100.0|2.4.5|2020.3|OK|
+|0.101.0|2.4.5|2020.3|OK|
+
+When using Unity 2020.2 or higher, 0.76.0 to 0.80.0 will cause compilation errors and is not recommended.
+
+## 2. Install Packages
+
+### 2-A. When using UniVRM 0.66.0 to 0.71.0
+
+Please use UniVGO 2.4.4.
+
+Write the following in `<Project>/Packages/package.json`.
+
+```json
+{
+  "dependencies": {
+    ///
+    "com.vrmc.unigltf": "https://github.com/vrm-c/UniVRM.git?path=/Assets/UniGLTF#v0.66.0",
+    "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.66.0",
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.66.0",
+    ///
+  }
+}
+```
+
+### 2-B. When using UniVRM 0.72.0 to 0.80.0
+
+Write the following in `<Project>/Packages/package.json`.
+
+```json
+{
+  "dependencies": {
+    ///
+    "com.vrmc.unigltf": "https://github.com/vrm-c/UniVRM.git?path=/Assets/UniGLTF#v0.72.0",
+    "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.72.0",
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.72.0",
+    ///
+  }
+}
+```
+
+### 2-C. When using UniVRM 0.81.0 to 0.90.0
+
+Write the following in `<Project>/Packages/package.json`.
+
+```json
+{
+  "dependencies": {
+    ///
+    "com.vrmc.gltf": "https://github.com/vrm-c/UniVRM.git?path=/Assets/UniGLTF#v0.81.0",
+    "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.81.0",
+    "com.vrmc.vrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM10#v0.81.0",
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.81.0",
+    ///
+  }
+}
+```
+
+## 3. Modify Define symbol
+
+Modify the define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) you are using.
+
+Unity Editor
+
+Menu Bar > `Edit` > `Project Settings`
+
+Project Settings Window
+
+`Player` > `Other Settings` > `Script Compilation` > `Scripting Define Symbols`
+
+Add the Define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) you are using.
+
+|symbol value|min version|max version|
+|:--|:--:|:--:|
+|VRMC_VRMSHADERS_0_72_OR_NEWER|0.72.0|0.84.0|
+|VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|(0.101.0)|
+
+## 4. Pre-set up sample project
+
+|unity version|rendering pipeline|package|link|
+|:--|:--:|:--:|:--:|
+|2021.1.28f1|BRP|UniVGO + UniVRM|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.1.brp.univrm)|
+|2021.3.0f1|BRP|UniVGO + UniVRM|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.brp.univrm)|
