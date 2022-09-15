@@ -43,7 +43,7 @@ If you are using Unity 2021.1.28f1 or lower.
 |UniShader.Standard.Particle.Utility|com.izayoi.unishaders|Particle shader utility|*|*|
 |UniShader.Standard.Utility|com.izayoi.unishaders|Standard shader utility|*|*|
 |UniShader.Urp.Utility|com.izayoi.unishaders|URP shader utility|*|*|
-|UniVgo2|com.izayoi.univgo2|VGO2 main program|*|*|
+|UniVgo2|com.izayoi.univgo|VGO2 main program|*|*|
 |UniVgo2.Editor|com.izayoi.univgo|VGO2 import / export|-|*|
 |VgoSpringBone|com.izayoi.vgospringbone|VGO Spring Bone|*|*|
 |VRMShaders.GLTF.IO.Editor|com.vrmc.vrmshaders|glTF import / export|-|-|
