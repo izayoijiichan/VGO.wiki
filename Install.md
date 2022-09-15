@@ -1,0 +1,200 @@
+## 1. Install Unity Hub
+
+[https://unity.com/ja/unity-hub](https://unity.com/ja/unity-hub)
+
+## 2. Install Unity Editor
+
+Install one of Unity Editor on Unity Hub.
+
+|Unity version|recommended|
+|:---|:---:|
+|2019.4.0f1||
+|2020.3.0f1||
+|2021.1.28f1||
+|2021.3.0f1|(recommended)|
+|2022.1.0f1|(recommended)|
+
+If you don't see the version you're looking for in Unity Hub, install it via the [Unity Download Archive](https://unity3d.com/jp/get-unity/download/archive).
+
+## 3-A. Installation procedure (case using the template project)
+
+### 3-1. Download sample project
+
+Download one of the UniVGO sample projects.
+
+|unity version|rendering pipeline|link|
+|:--|:--:|:--:|
+|2021.1.28f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.1.brp)|
+|2021.1.28f1|URP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.1.urp)|
+|2021.1.28f1|HDRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.1.hdrp)|
+|2021.3.0f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.brp)|
+|2021.3.0f1|URP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.urp)|
+|2021.3.0f1|HDRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.hdrp)|
+
+### 3-2. Load project
+
+At the Unity Hub, add the sample project downloaded in step 1 to the list.  
+The specified folder is the project folder.
+
+## 3-B. Installation procedure (case you create your own project)
+
+### 3-1. Creating a new project
+
+Create a new 3D project in Unity Editor or Unity Hub.
+
+```
+    <Project>
+        Assets
+        Packages
+        ProjectSettings
+```
+
+### 3-2. Add Define symbol
+
+Unity Editor
+
+Menu Bar > `Edit` > `Project Settings`
+
+Project Settings Window
+
+`Player` > `Other Settings` > `Script Compilation` > `Scripting Define Symbols`
+
+Add the Define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) you are using.
+
+|symbol value|min version|max version|
+|:--|:--:|:--:|
+|VRMC_VRMSHADERS_0_72_OR_NEWER|0.72.0|0.84.0|
+|VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|(0.101.0)|
+
+Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you are using.
+
+|symbol value|min version|max version|
+|:--|:--:|:--:|
+|LILTOON_1_2_12_OR_OLDER|(1.2.0)|1.2.12|
+|LILTOON_1_3_0_OR_NEWER|1.3.0|(1.3.3)|
+
+Click `Apply` button.
+
+### 3-3. Install Packages
+
+Import UniVGO and dependent packages into your project.  
+Write the following in `<Project>/Packages/package.json`.  
+You need to be careful where you add them.
+
+#### 3-3-1. Basic System Packages
+
+If you are using Unity 2021.1.28f1 or lower, add the following settings. Otherwise, do nothing.
+
+```json
+{
+  "scopedRegistries": [
+    {
+      "name": "Unity NuGet",
+      "url": "https://unitynuget-registry.azurewebsites.net",
+      "scopes": ["org.nuget"]
+    }
+  ],
+  "dependencies": {
+    "org.nuget.system.buffers": "4.4.0",
+    "org.nuget.system.memory": "4.5.0",
+    "org.nuget.system.numerics.vectors": "4.4.0",
+  }
+}
+```
+
+#### 3-3-2. Basic Packages
+
+To use UniVGO, add the following settings.
+
+```json
+{
+  "dependencies": {
+    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.0.1",
+    "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.4.0",
+    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.1",
+    "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
+    "com.unity.nuget.newtonsoft-json": "3.0.2",
+    "com.unity.ugui": "1.0.0",
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.85.0",
+  }
+}
+```
+
+#### 3-3-3. Additional Packages
+
+If you want to use lilToon shader, append the following line.
+
+```json
+{
+  "dependencies": {
+    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.3.1",
+  }
+}
+```
+
+If you want to use URP, append the following line.
+
+```json
+{
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "11.0.0",
+  }
+}
+```
+
+If you want to use HDRP, append the following line.
+
+```json
+{
+  "dependencies": {
+    "com.unity.render-pipelines.high-definition": "11.0.0",
+  }
+}
+```
+
+## 4. Confirmation of installation completion
+
+### 4-1. Confirm Console
+
+Check that no errors are displayed in the Unity Editor console.
+
+### 4-2. Confirm Menu
+
+Check that the menu item `Tools` > `UniVGO` is displayed on the menu bar of Unity Editor.
+
+### 4-3. Confirm Installed Packages
+
+Menu Bar > `Window` > `Package Manager`
+
+Package Manager (Popup Window)
+
+Packages: in Project
+
+|package author|package name|version|remarks|
+|:--|:--|:--:|:--|
+|Microsoft|System.Buffers (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
+|Microsoft|System.Memory (Nuget)|4.5.2|Unity 2021.1.28f1 or lower only|
+|Microsoft|System.Numerics.Vectors (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
+|Unity|Newtonsoft Json|3.0.2||
+|Unity|Universal RP|(11.0.0)|URP only|
+|Unity|High Definition RP|(11.0.0)|HDRP only|
+|lilxyzw|lilToon|(1.3.1)|if your project use lilToon shader|
+|Izayoi Jiichan|lilToon Shader Utility|1.0.1||
+|Izayoi Jiichan|UniShaders|1.4.0||
+|Izayoi Jiichan|UniVGO 2|2.5.0||
+|Izayoi Jiichan|VgoSpringBone|1.1.2||
+|VRM Consortium|UniGLTF|(0.85.0)||
+|VRM Consortium|VRM Shaders|(0.85.0)||
+
+## 5. Causes of installation errors
+
+Possible causes of the error are as follows.
+
+- Different Unity version.
+- Different versions of the package or bad combination.
+- Duplicate or missing file.
+- `asmdef` settings have been changed.
+- `asmdef.meta` settings have been changed.
+- The `.meta` guid of the file has changed.
+- `System.Buffers.dll`, `System.Memory.dll`, `System.Numerics.Vectors.dll` is duplicated.
+- `NewtonSoft.Json.dll` is duplicated.
