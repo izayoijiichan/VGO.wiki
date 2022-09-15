@@ -1,6 +1,6 @@
 When all settings are completed, export the VGO file (.vgo).
 
-![image1](https://github.com/izayoijiichan/vgo2/blob/main/Documentation~/UniVGO/Images/501_Export.png)
+![image1](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Images/501_Export.png)
 
 Select the GameObject you want to output in Hierarchy.
 
