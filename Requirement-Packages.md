@@ -18,7 +18,7 @@ If you are using Unity 2021.1.28f1 or lower.
 |com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.0.1|21 Aug, 2022|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|
 |com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.4.0|20 May, 2022|[link](https://github.com/izayoijiichan/UniShaders)|
 |com.izayoi.vgospringbone|Izayoi Jiichan|GitHub|1.1.2|24 Aug, 2022|[link](https://github.com/izayoijiichan/VgoSpringBone)|
-|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.1|15 Sep, 2022|[link](https://github.com/izayoijiichan/VGO)|
+|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.2|18 Sep, 2022|[link](https://github.com/izayoijiichan/VGO)|
 |com.vrmc.vrmshaders|vrm-c|GitHub|0.85.0|30 Sep, 2021|[link](https://github.com/vrm-c/UniVRM/tree/master/Assets/VRMShaders)|
 
 ### Additional Packages
@@ -43,8 +43,8 @@ If you are using Unity 2021.1.28f1 or lower.
 |UniShader.Standard.Particle.Utility|com.izayoi.unishaders|Particle shader utility|*|*|
 |UniShader.Standard.Utility|com.izayoi.unishaders|Standard shader utility|*|*|
 |UniShader.Urp.Utility|com.izayoi.unishaders|URP shader utility|*|*|
-|UniVgo2|com.izayoi.univgo|VGO2 main program|*|*|
-|UniVgo2.Editor|com.izayoi.univgo|VGO2 import / export|-|*|
+|UniVgo2|com.izayoi.univgo2|VGO2 main program|*|*|
+|UniVgo2.Editor|com.izayoi.univgo2|VGO2 import / export|-|*|
 |VgoSpringBone|com.izayoi.vgospringbone|VGO Spring Bone|*|*|
 |VRMShaders.GLTF.IO.Editor|com.vrmc.vrmshaders|glTF import / export|-|-|
 |VRMShaders.GLTF.IO.Runtime|com.vrmc.vrmshaders||*|*|
