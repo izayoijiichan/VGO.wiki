@@ -6,11 +6,10 @@
 
 Install one of Unity Editor on Unity Hub.
 
-|Unity version|recommended|
+|Unity version|remarks|
 |:---|:---:|
-|2019.4.0f1||
+|2019.4.0f1|(expired)|
 |2020.3.0f1||
-|2021.1.28f1||
 |2021.3.0f1|(recommended)|
 |2022.1.0f1|(recommended)|
 
@@ -24,9 +23,8 @@ Download one of the UniVGO sample projects.
 
 |unity version|rendering pipeline|link|
 |:--|:--:|:--:|
-|2021.1.28f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.1.brp)|
-|2021.1.28f1|URP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.1.urp)|
-|2021.1.28f1|HDRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.1.hdrp)|
+|2019.4.40f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2019.4.brp)|
+|2020.3.39f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2020.3.brp)|
 |2021.3.0f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.brp)|
 |2021.3.0f1|URP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.urp)|
 |2021.3.0f1|HDRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.hdrp)|
@@ -51,11 +49,13 @@ Create a new 3D project in Unity Editor or Unity Hub.
 
 ### 3-2. Add Define symbol
 
+This is only necessary when using UniVGO version 2.5.0 or lower.
+
 Unity Editor
 
-Menu Bar > `Edit` > `Project Settings`
+Menu Bar > `Edit` > `Projcet Settings`
 
-Project Settings Window
+Projcet Settings Window
 
 `Player` > `Other Settings` > `Script Compilation` > `Scripting Define Symbols`
 
@@ -81,7 +81,7 @@ Import UniVGO and dependent packages into your project.
 Write the following in `<Project>/Packages/package.json`.  
 You need to be careful where you add them.
 
-#### 3-3-1. Basic System Packages
+#### 3-3-1. Basic Sytem Packages
 
 If you are using Unity 2021.1.28f1 or lower, add the following settings. Otherwise, do nothing.
 
@@ -111,7 +111,7 @@ To use UniVGO, add the following settings.
   "dependencies": {
     "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.0.1",
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.4.0",
-    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.1",
+    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO2.git#v2.5.2",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
     "com.unity.nuget.newtonsoft-json": "3.0.2",
     "com.unity.ugui": "1.0.0",
@@ -120,7 +120,7 @@ To use UniVGO, add the following settings.
 }
 ```
 
-#### 3-3-3. Additional Packages
+#### 3-3-3. Addtional Packages
 
 If you want to use lilToon shader, append the following line.
 
@@ -181,7 +181,7 @@ Packages: in Project
 |lilxyzw|lilToon|(1.3.1)|if your project use lilToon shader|
 |Izayoi Jiichan|lilToon Shader Utility|1.0.1||
 |Izayoi Jiichan|UniShaders|1.4.0||
-|Izayoi Jiichan|UniVGO 2|2.5.0||
+|Izayoi Jiichan|UniVGO 2|2.5.2||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
 |VRM Consortium|UniGLTF|(0.85.0)||
 |VRM Consortium|VRM Shaders|(0.85.0)||
