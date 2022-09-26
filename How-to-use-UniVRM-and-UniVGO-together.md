@@ -78,7 +78,7 @@ Write the following in `<Project>/Packages/package.json`.
 }
 ```
 
-### 2-C. When using UniVRM 0.81.0 to 0.90.0
+### 2-C. When using UniVRM 0.81.0 to 0.99.0
 
 Write the following in `<Project>/Packages/package.json`.
 
@@ -118,5 +118,6 @@ Add the Define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) y
 
 |unity version|rendering pipeline|package|link|
 |:--|:--:|:--:|:--:|
-|2021.1.28f1|BRP|UniVGO + UniVRM|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.1.brp.univrm)|
+|2019.4.40f1|BRP|UniVGO + UniVRM|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2019.4.brp.univrm)|
+|2020.3.39f1|BRP|UniVGO + UniVRM|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2020.3.brp.univrm)|
 |2021.3.0f1|BRP|UniVGO + UniVRM|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.brp.univrm)|
