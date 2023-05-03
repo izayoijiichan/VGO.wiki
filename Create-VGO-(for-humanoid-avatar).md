@@ -47,17 +47,17 @@ Create a configuration file with `Create` > `Vgo` > `Blend Shape Configuration`.
 
 [Vgo Blend Shape]
 
+Set the configuration file to the `Blend Shape Configuration` of the `Vgo Blend Shape` component.
+
+Then, configure the following settings for your avatar
+
 |No|item|description|remarks|
 |:---:|:---|:---|:---|
-|1|Kind|The kind of BlendShape. Select `Face`.|Required|
+|1|Kind|The kind of Blend Shape. Select `Face`.|Required|
 |2|Face Parts|Associate which part of the face the BlendShape is.|Option|
 |3|Blinks|Register the BlendShape to use when blinking.|Option|
 |4|Visemes|Associate the viseme. Only vowels are OK.|Option|
 |5|Presets|Register the preset.|Option|
-
-Blend Shape's index is counted from 0 at the top.
-
-After setting, set the configuration file in `Blend Shape Configuration` of the `Vgo BlendShape` component.
 
 ## 4. Remarks
 
