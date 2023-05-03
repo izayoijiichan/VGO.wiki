@@ -65,7 +65,7 @@ Add the Define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) y
 |symbol value|min version|max version|
 |:--|:--:|:--:|
 |VRMC_VRMSHADERS_0_72_OR_NEWER|0.72.0|0.84.0|
-|VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|(0.101.0)|
+|VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|(0.110.0)|
 
 Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you are using.
 
