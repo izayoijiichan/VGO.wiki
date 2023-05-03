@@ -86,7 +86,7 @@ Write the following in `<Project>/Packages/package.json`.
 }
 ```
 
-### 2-C. When using UniVRM 0.81.0 to 0.99.0
+### 2-C. When using UniVRM 0.81.0 to 0.110.0
 
 Write the following in `<Project>/Packages/package.json`.
 
