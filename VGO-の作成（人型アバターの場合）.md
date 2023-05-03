@@ -45,19 +45,19 @@
 次に `Project` タブ上で右クリックをし、  
 `Create` > `Vgo` > `Blend Shape Configuration` で設定ファイルを作成します。
 
-【Vgo BlendShape】
+【Vgo Blend Shape】
+
+`Vgo Blend Shape` コンポーネントの `Blend Shape Configuration` に設定ファイルを設定します。
+
+続けて、アバターに合わせて以下の設定を行います。
 
 |No|項目|説明|備考|
 |:---:|:---|:---|:---|
 |1|Kind|BlendShapeの種類です。`Face`を選択します。|必須|
 |2|Face Parts|BlendShapeが顔のどのパーツであるか関連付けます。|任意|
-|3|Blinks|瞬きの際に使用する BlendShape を登録します。|任意|
+|3|Blinks|瞬きの際に使用する Blend Shape を登録します。|任意|
 |4|Visemes|口形素を関連付けます。母音のみでもOKです。|任意|
 |5|Presets|プリセットを登録します。|任意|
-
-BlendShape の index は 一番上を 0 として順にカウントします。
-
-設定が終わりましたら、`Vgo Blend Shape` コンポーネントの `Blend ShapeC onfiguration` に設定ファイルを設定します。
 
 ## 4. 備考
 
