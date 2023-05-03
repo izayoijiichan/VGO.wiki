@@ -4,7 +4,7 @@ The contents described in this manual are for the following versions.
 
 |No|item|min value|max value|
 |:---:|:---|:---:|:---:|
-|1|Unity version|2019.4|2022.1|
+|1|Unity version|2019.4|2022.2|
 |2|UniVGO version|2.4.11|2.5.4|
 |3|VGO spec version|2.4|2.5|
 
