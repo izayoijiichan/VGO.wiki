@@ -11,7 +11,8 @@ Install one of Unity Editor on Unity Hub.
 |2019.4.0f1|(expired)|
 |2020.3.0f1||
 |2021.3.0f1|(recommended)|
-|2022.1.0f1|(recommended)|
+|2022.1.0f1||
+|2022.2.0f1|(recommended)|
 
 If you don't see the version you're looking for in Unity Hub, install it via the [Unity Download Archive](https://unity3d.com/jp/get-unity/download/archive).
 
@@ -71,7 +72,7 @@ Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you a
 |symbol value|min version|max version|
 |:--|:--:|:--:|
 |LILTOON_1_2_12_OR_OLDER|(1.2.0)|1.2.12|
-|LILTOON_1_3_0_OR_NEWER|1.3.0|(1.3.3)|
+|LILTOON_1_3_0_OR_NEWER|1.3.0|(1.3.7)|
 
 Click `Apply` button.
 
@@ -109,13 +110,13 @@ To use UniVGO, add the following settings.
 ```json
 {
   "dependencies": {
-    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.0.1",
+    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.0.2",
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.4.0",
-    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.3",
+    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.4",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
-    "com.unity.nuget.newtonsoft-json": "3.0.2",
+    "com.unity.nuget.newtonsoft-json": "3.1.0",
     "com.unity.ugui": "1.0.0",
-    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.85.0",
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.105.0",
   }
 }
 ```
@@ -127,7 +128,7 @@ If you want to use lilToon shader, append the following line.
 ```json
 {
   "dependencies": {
-    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.3.1",
+    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.3.7",
   }
 }
 ```
@@ -175,16 +176,16 @@ Packages: in Project
 |Microsoft|System.Buffers (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
 |Microsoft|System.Memory (Nuget)|4.5.2|Unity 2021.1.28f1 or lower only|
 |Microsoft|System.Numerics.Vectors (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
-|Unity|Newtonsoft Json|3.0.2||
+|Unity|Newtonsoft Json|3.1.0||
 |Unity|Universal RP|(11.0.0)|URP only|
 |Unity|High Definition RP|(11.0.0)|HDRP only|
-|lilxyzw|lilToon|(1.3.1)|if your project use lilToon shader|
-|Izayoi Jiichan|lilToon Shader Utility|1.0.1||
+|lilxyzw|lilToon|(1.3.7)|if your project use lilToon shader|
+|Izayoi Jiichan|lilToon Shader Utility|1.0.2||
 |Izayoi Jiichan|UniShaders|1.4.0||
-|Izayoi Jiichan|UniVGO 2|2.5.3||
+|Izayoi Jiichan|UniVGO 2|2.5.4||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
-|VRM Consortium|UniGLTF|(0.85.0)||
-|VRM Consortium|VRM Shaders|(0.85.0)||
+|VRM Consortium|UniGLTF|(0.105.0)||
+|VRM Consortium|VRM Shaders|(0.105.0)||
 
 ## 5. Causes of installation errors
 
