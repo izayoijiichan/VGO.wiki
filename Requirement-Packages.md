@@ -25,7 +25,7 @@ If you are using Unity 2021.1.28f1 or lower.
 
 |package name|owner|repository|version|release date|link|remarks|
 |:---|:---:|:---:|:---:|:---:|:---:|:---|
-|jp.lilxyzw.liltoon|lilxyzw|GitHub|1.3.1|28 Jun, 2022|[link](https://github.com/lilxyzw/lilToon)||
+|jp.lilxyzw.liltoon|lilxyzw|GitHub|1.3.7|17 Jan, 2023|[link](https://github.com/lilxyzw/lilToon)||
 |com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|11.0.0|26 Oct, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@11.0)|URP only|
 |com.unity.render-pipelines.high-definition|Unity Technologies|Unity Registry|11.0.0|26 Oct, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@11.0)|HDRP only|
 
