@@ -199,3 +199,4 @@ Possible causes of the error are as follows.
 - The `.meta` guid of the file has changed.
 - `System.Buffers.dll`, `System.Memory.dll`, `System.Numerics.Vectors.dll` is duplicated.
 - `NewtonSoft.Json.dll` is duplicated.
+- `LFS` data not retrieved.
