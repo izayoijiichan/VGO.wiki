@@ -14,12 +14,12 @@ If you are using Unity 2021.1.28f1 or lower.
 
 |package name|owner|repository|version|release date|link|
 |:---|:---:|:---:|:---:|:---:|:---:|
-|com.unity.nuget.newtonsoft-json|Unity Technologies|NuGet|3.0.2|29 Mar, 2022|[link](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0)|
-|com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.0.1|21 Aug, 2022|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|
+|com.unity.nuget.newtonsoft-json|Unity Technologies|NuGet|3.1.0|13 Mar, 2023|[link](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0)|
+|com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.0.2|3 May, 2023|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|
 |com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.4.0|20 May, 2022|[link](https://github.com/izayoijiichan/UniShaders)|
 |com.izayoi.vgospringbone|Izayoi Jiichan|GitHub|1.1.2|24 Aug, 2022|[link](https://github.com/izayoijiichan/VgoSpringBone)|
-|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.3|4 Apr, 2022|[link](https://github.com/izayoijiichan/VGO)|
-|com.vrmc.vrmshaders|vrm-c|GitHub|0.85.0|30 Sep, 2021|[link](https://github.com/vrm-c/UniVRM/tree/master/Assets/VRMShaders)|
+|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.4|4 May, 2023|[link](https://github.com/izayoijiichan/VGO)|
+|com.vrmc.vrmshaders|vrm-c|GitHub|0.105.0|7 Oct, 2022|[link](https://github.com/vrm-c/UniVRM/tree/master/Assets/VRMShaders)|
 
 ### Additional Packages
 
