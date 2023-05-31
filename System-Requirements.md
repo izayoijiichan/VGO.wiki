@@ -31,8 +31,8 @@
 
 |Api Compatibility Level|
 |:---:|
-|Net Standard 2.0|
-|Net Standard 2.1|
+|.Net Standard 2.0|
+|.Net Standard 2.1|
 
 ## Supported UniVGO versions
 
