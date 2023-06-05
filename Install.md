@@ -10,9 +10,8 @@ Install one of Unity Editor on Unity Hub.
 |:---|:---:|
 |2019.4.0f1|(expired)|
 |2020.3.0f1||
-|2021.3.0f1|(recommended)|
-|2022.1.0f1||
-|2022.2.0f1|(recommended)|
+|2021.3.0f1||
+|2022.3.0f1|recommended|
 
 If you don't see the version you're looking for in Unity Hub, install it via the [Unity Download Archive](https://unity3d.com/jp/get-unity/download/archive).
 
@@ -29,6 +28,7 @@ Download one of the UniVGO sample projects.
 |2021.3.0f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.brp)|
 |2021.3.0f1|URP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.urp)|
 |2021.3.0f1|HDRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.hdrp)|
+|2022.3.0f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2022.3.brp)|
 
 ### 3-2. Load project
 
@@ -115,7 +115,7 @@ To use UniVGO, add the following settings.
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.4.0",
     "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.5",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
-    "com.unity.nuget.newtonsoft-json": "3.1.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
     "com.unity.ugui": "1.0.0",
     "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.105.0",
   }
