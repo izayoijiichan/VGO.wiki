@@ -2,7 +2,7 @@
 
 The version combinations are as follows.
 
-|min Unity|UniVRM|min UniVGO|recommended UniVGO|Result|
+|min Unity|UniVRM|min UniVGO|recommended UniVGO|Check|
 |:---:|:---:|:---:|:---:|:---:|
 |2019.4|0.66.0|2.4.4|2.5.1|OK|
 |2019.4|0.68.2|2.4.4|2.5.1|OK|
