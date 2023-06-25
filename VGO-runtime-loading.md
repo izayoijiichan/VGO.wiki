@@ -32,6 +32,8 @@ If you write your own script, write as follows.
 
     public class RuntimeLoadBehaviour : MonoBehaviour
     {
+        private readonly VgoImporter _VgoImporter = new();
+
         [SerializeField]
         private string _FilePath;
 
@@ -39,11 +41,9 @@ If you write your own script, write as follows.
 
         private void Start()
         {
-            VgoImporter importer = new();
+            ModelAsset modelAsset = _VgoImporter.Load(_FilePath);
 
-            ModelAsset modelAsset = importer.Load(_FilePath);
-
-            importer.ReflectSkybox(Camera.main, modelAsset);
+            _VgoImporter.ReflectSkybox(Camera.main, modelAsset);
 
             _ModelAssetDisposer = modelAsset;
         }
