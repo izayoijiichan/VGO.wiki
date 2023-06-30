@@ -30,7 +30,7 @@ If you write your own script, write as follows.
     using UnityEngine;
     using UniVgo2;
 
-    public class RuntimeLoadComponent : MonoBehaviour
+    public class RuntimeLoadBehaviour : MonoBehaviour
     {
         private readonly VgoImporter _VgoImporter = new();
 
