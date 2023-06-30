@@ -35,22 +35,22 @@ If you write your own script, write as follows.
         private readonly VgoImporter _VgoImporter = new();
 
         [SerializeField]
-        private string _FilePath;
+        private string _FilePath = string.Empty;
 
-        private IDisposable _ModelAssetDisposer;
+        private IDisposable? _VgoModelAssetDisposer;
 
         private void Start()
         {
-            ModelAsset modelAsset = _VgoImporter.Load(_FilePath);
+            VgoModelAsset vgoModelAsset = _VgoImporter.Load(_FilePath);
 
-            _VgoImporter.ReflectSkybox(Camera.main, modelAsset);
+            _VgoImporter.ReflectSkybox(Camera.main, vgoModelAsset);
 
-            _ModelAssetDisposer = modelAsset;
+            _VgoModelAssetDisposer = vgoModelAsset;
         }
 
         private void OnDestroy()
         {
-            _ModelAssetDisposer?.Dispose();
+            _VgoModelAssetDisposer?.Dispose();
         }
     }
 ~~~
