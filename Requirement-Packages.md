@@ -37,13 +37,13 @@ If you are using Unity 2021.1.28f1 or lower.
 |LilToonShader.Utility|com.izayoi.liltoon.shader.utility|lilToon shader utility|*|*|
 |MToon|com.vrmc.vrmshaders|MToon shader utility|*|*|
 |MToon.Editor|com.vrmc.vrmshaders|MToon shader setting utility|-|-|
-|NewtonVgo|com.izayoi.univgo2|for Newton.JSON vgo program|*|*|
+|NewtonVgo|com.izayoi.univgo|for Newton.JSON vgo program|*|*|
 |UniShader.Hdrp.Utility|com.izayoi.unishaders|HDRP shader utility|*|*|
 |UniShader.Skybox.Utility|com.izayoi.unishaders|Skybox shader utility|*|*|
 |UniShader.Standard.Particle.Utility|com.izayoi.unishaders|Particle shader utility|*|*|
 |UniShader.Standard.Utility|com.izayoi.unishaders|Standard shader utility|*|*|
 |UniShader.Urp.Utility|com.izayoi.unishaders|URP shader utility|*|*|
-|UniVgo2|com.izayoi.univgo2|VGO2 main program|*|*|
+|UniVgo2|com.izayoi.univgo|VGO2 main program|*|*|
 |UniVgo2.Editor|com.izayoi.univgo2|VGO2 import / export|-|*|
 |VgoSpringBone|com.izayoi.vgospringbone|VGO Spring Bone|*|*|
 |VRMShaders.GLTF.IO.Editor|com.vrmc.vrmshaders|glTF import / export|-|-|
