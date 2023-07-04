@@ -88,7 +88,7 @@ Write the following in `<Project>/Packages/package.json`.
 }
 ```
 
-### 2-C. When using UniVRM 0.81.0 to 0.110.0
+### 2-C. When using UniVRM 0.81.0 to 0.112.0
 
 Write the following in `<Project>/Packages/package.json`.
 
@@ -122,7 +122,7 @@ Add the Define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) y
 |symbol value|min version|max version|
 |:--|:--:|:--:|
 |VRMC_VRMSHADERS_0_72_OR_NEWER|0.72.0|0.84.0|
-|VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|(0.110.0)|
+|VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|(0.112.0)|
 
 ## 4. Pre-set up sample project
 
