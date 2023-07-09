@@ -18,7 +18,7 @@ If you are using Unity 2021.1.28f1 or lower.
 |com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.4.0|30 May, 2023|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|
 |com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.4.0|20 May, 2022|[link](https://github.com/izayoijiichan/UniShaders)|
 |com.izayoi.vgospringbone|Izayoi Jiichan|GitHub|1.1.2|24 Aug, 2022|[link](https://github.com/izayoijiichan/VgoSpringBone)|
-|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.8|5 Jul, 2023|[link](https://github.com/izayoijiichan/VGO)|
+|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.9|10 Jul, 2023|[link](https://github.com/izayoijiichan/VGO)|
 |com.vrmc.vrmshaders|vrm-c|GitHub|0.105.0|7 Oct, 2022|[link](https://github.com/vrm-c/UniVRM/tree/master/Assets/VRMShaders)|
 
 ### Additional Packages
@@ -50,3 +50,6 @@ If you are using Unity 2021.1.28f1 or lower.
 |VRMShaders.GLTF.IO.Runtime|com.vrmc.vrmshaders||*|*|
 |VRMShaders.GLTF.UniUnlit.Editor|com.vrmc.vrmshaders|Unlit shader utility|-|-|
 |VRMShaders.GLTF.UniUnlit.Runtime|com.vrmc.vrmshaders|Unlit shader utility|*|*|
+|VRMShaders.VRM10.MToon10.Editor|com.vrmc.vrmshaders|MToon 1.0shader utility|-|-|
+|VRMShaders.VRM10.MToon10.Runtime|com.vrmc.vrmshaders|MToon 1.0shader utility|*|*|
+
