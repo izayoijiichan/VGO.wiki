@@ -26,6 +26,7 @@
 |Android|IL2CPP||
 |(Mac)|(Editor)|unconfirmed|
 |(iOS)|(IL2CPP)|unconfirmed|
+|WebGL|(JavaScript)||
 
 ## Supported .NET Frameworks
 
