@@ -57,7 +57,7 @@
 
 ## UniVGO Version Features
 
-|UniVGO version|Features|
+|UniVGO version|features|
 |:---:|:---:|
 |2.5.7|stable|
 |2.5.9|latest|
