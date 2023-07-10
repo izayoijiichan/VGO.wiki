@@ -54,3 +54,10 @@
 |Unity 2023.1|BRP|2.0.0|2.5.9|2.5.9|
 |Unity 2023.1|URP|2.4.6|2.5.9|2.5.9|
 |Unity 2023.1|HDRP|2.4.2|2.5.9|2.5.9|
+
+## UniVGO Version Features
+
+|UniVGO version|Features|
+|:---:|:---:|
+|2.5.7|stable|
+|2.5.9|latest|
