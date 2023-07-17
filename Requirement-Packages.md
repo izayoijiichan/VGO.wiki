@@ -16,9 +16,9 @@ If you are using Unity 2021.1.28f1 or lower.
 |:---|:---:|:---:|:---:|:---:|:---:|
 |com.unity.nuget.newtonsoft-json|Unity Technologies|NuGet|3.2.1|2 May, 2023|[link](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0)|
 |com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.4.0|30 May, 2023|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|
-|com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.4.0|20 May, 2022|[link](https://github.com/izayoijiichan/UniShaders)|
+|com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.5.0|17 Jul 2023|[link](https://github.com/izayoijiichan/UniShaders)|
 |com.izayoi.vgospringbone|Izayoi Jiichan|GitHub|1.1.2|24 Aug, 2022|[link](https://github.com/izayoijiichan/VgoSpringBone)|
-|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.9|10 Jul, 2023|[link](https://github.com/izayoijiichan/VGO)|
+|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.10|17 Jul, 2023|[link](https://github.com/izayoijiichan/VGO)|
 |com.vrmc.vrmshaders|vrm-c|GitHub|0.105.0|7 Oct, 2022|[link](https://github.com/vrm-c/UniVRM/tree/master/Assets/VRMShaders)|
 
 ### Additional Packages
@@ -39,9 +39,11 @@ If you are using Unity 2021.1.28f1 or lower.
 |MToon.Editor|com.vrmc.vrmshaders|MToon shader setting utility|-|-|
 |NewtonVgo|com.izayoi.univgo|for Newton.JSON vgo program|*|*|
 |UniShader.Hdrp.Utility|com.izayoi.unishaders|HDRP shader utility|*|*|
+|UniShader.Shared|Unity shader shared utility|*|*|
 |UniShader.Skybox.Utility|com.izayoi.unishaders|Skybox shader utility|*|*|
 |UniShader.Standard.Particle.Utility|com.izayoi.unishaders|Particle shader utility|*|*|
 |UniShader.Standard.Utility|com.izayoi.unishaders|Standard shader utility|*|*|
+|UniShader.Urp.Particle.Utility|URP Particle shader utility|*|*|
 |UniShader.Urp.Utility|com.izayoi.unishaders|URP shader utility|*|*|
 |UniVgo2|com.izayoi.univgo|VGO2 main program|*|*|
 |UniVgo2.Editor|com.izayoi.univgo|VGO2 import / export|-|*|
@@ -52,4 +54,3 @@ If you are using Unity 2021.1.28f1 or lower.
 |VRMShaders.GLTF.UniUnlit.Runtime|com.vrmc.vrmshaders|Unlit shader utility|*|*|
 |VRMShaders.VRM10.MToon10.Editor|com.vrmc.vrmshaders|MToon 1.0shader utility|-|-|
 |VRMShaders.VRM10.MToon10.Runtime|com.vrmc.vrmshaders|MToon 1.0shader utility|*|*|
-
