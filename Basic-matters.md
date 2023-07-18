@@ -55,6 +55,6 @@ The supported shaders are as follows.
 |20|HDRP|HDRP/Lit|HD Render Pipeline Lit shader|||
 |21|HDRP|HDRP/Eye|HD Render Pipeline Eye shader|||
 |22|HDRP|HDRP/Hair|HD Render Pipeline Hair shader|||
-|23|BRP/URP/HDRP|lilToon|lilToon shader|1.2|1.3|
+|23|BRP/URP/HDRP|lilToon|lilToon shader|1.2|1.4|
 
 - Skybox / Cubemap is not supported.
