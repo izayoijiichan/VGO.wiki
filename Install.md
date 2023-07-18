@@ -1,6 +1,6 @@
 ## 1. Install Unity Hub
 
-[https://unity.com/ja/unity-hub](https://unity.com/ja/unity-hub)
+[https://unity.com/unity-hub](https://unity.com/unity-hub)
 
 ## 2. Install Unity Editor
 
