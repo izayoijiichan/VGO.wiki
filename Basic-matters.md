@@ -45,13 +45,16 @@ The supported shaders are as follows.
 |10|BRP|Unlit/Transparent Cutout||||
 |11|BRP|UniGLTF/StandardVColor|Vertex Color shader|||
 |12|BRP|UniGLTF/Unlit||||
-|13|BRP|VRM/MToon||||
-|14|URP|Universal Render Pipeline/Lit|Universal Render Pipeline Lit shader|||
-|15|URP|Universal Render Pipeline/Simple Lit|Universal Render Pipeline Simple Lit shader|||
-|16|URP|Universal Render Pipeline/Unlit|Universal Render Pipeline Unlit shader|||
-|17|HDRP|HDRP/Lit|HD Render Pipeline Lit shader|||
-|18|HDRP|HDRP/Eye|HD Render Pipeline Eye shader|||
-|19|HDRP|HDRP/Hair|HD Render Pipeline Hair shader|||
-|20|BRP/URP/HDRP|lilToon|lilToon shader|1.2|1.3|
+|13|BRP|VRM/MToon|MToon 0.x shader|||
+|14|BRP/URP|VRM10/MToon10|MToon 1.0 shader|||
+|15|URP|Universal Render Pipeline/Lit|Universal Render Pipeline Lit shader|||
+|16|URP|Universal Render Pipeline/Simple Lit|Universal Render Pipeline Simple Lit shader|||
+|17|URP|Universal Render Pipeline/Unlit|Universal Render Pipeline Unlit shader|||
+|18|URP|Universal Render Pipeline/Particles/Lit|Universal Render Pipeline Particle Lit shader|||
+|19|URP|Universal Render Pipeline/Particles/Unlit|Universal Render Pipeline Particle Unlit shader|||
+|20|HDRP|HDRP/Lit|HD Render Pipeline Lit shader|||
+|21|HDRP|HDRP/Eye|HD Render Pipeline Eye shader|||
+|22|HDRP|HDRP/Hair|HD Render Pipeline Hair shader|||
+|23|BRP/URP/HDRP|lilToon|lilToon shader|1.2|1.3|
 
 - Skybox / Cubemap is not supported.
