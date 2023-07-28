@@ -184,8 +184,8 @@ Packages: in Project
 |Unity|Universal RP|(11.0.0)|URP only|
 |Unity|High Definition RP|(11.0.0)|HDRP only|
 |lilxyzw|lilToon|(1.4.0)|if your project use lilToon shader|
-|Izayoi Jiichan|lilToon Shader Utility|1.6.0||
-|Izayoi Jiichan|UniShaders|1.5.0||
+|Izayoi Jiichan|lilToon Shader Utility|1.4.0||
+|Izayoi Jiichan|UniShaders|1.6.0||
 |Izayoi Jiichan|UniVGO 2|2.5.12||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
 |VRM Consortium|UniGLTF|(0.105.0)||
