@@ -14,7 +14,7 @@ Install one of Unity Editor on Unity Hub.
 |2022.3.0f1|recommended|
 |2023.1.0f1|recommended|
 
-If you don't see the version you're looking for in Unity Hub, install it via the [Unity Download Archive](https://unity3d.com/jp/get-unity/download/archive).
+If you don't see the version you're looking for in Unity Hub, install it via the [Unity Download Archive](https://unity.com/releases/editor/archive).
 
 ## 3-A. Installation procedure (case using the template project)
 
