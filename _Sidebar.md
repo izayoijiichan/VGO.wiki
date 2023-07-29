@@ -4,6 +4,7 @@
 * [[Install]]
 * Other information
   * [[How to use UniVRM and UniVGO together]]
+  * [[View the contents of the VGO file]]
 
 ## Usage
 * [[Basic matters]]
