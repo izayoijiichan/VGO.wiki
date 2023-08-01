@@ -59,5 +59,4 @@
 
 |UniVGO version|features|
 |:---:|:---:|
-|2.5.7|stable|
 |2.5.13|latest (recommend)|
