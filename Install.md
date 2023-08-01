@@ -68,7 +68,7 @@ Add the Define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) y
 |VRMC_VRMSHADERS_0_72_OR_NEWER|0.72.0|0.78.0|
 |VRMC_VRMSHADERS_0_79_OR_NEWER|0.79.0|0.84.0|
 |VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|0.103.0|
-|VRMC_VRMSHADERS_0_104_OR_NEWER|0.104.0|(0.112.0)|
+|VRMC_VRMSHADERS_0_104_OR_NEWER|0.104.0|(0.113.0)|
 
 Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you are using.
 
@@ -116,7 +116,7 @@ To use UniVGO, add the following settings.
   "dependencies": {
     "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.4.0",
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.6.0",
-    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.12",
+    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.13",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
     "com.unity.nuget.newtonsoft-json": "3.2.1",
     "com.unity.ugui": "1.0.0",
@@ -186,7 +186,7 @@ Packages: in Project
 |lilxyzw|lilToon|(1.4.0)|if your project use lilToon shader|
 |Izayoi Jiichan|lilToon Shader Utility|1.4.0||
 |Izayoi Jiichan|UniShaders|1.6.0||
-|Izayoi Jiichan|UniVGO 2|2.5.12||
+|Izayoi Jiichan|UniVGO 2|2.5.13||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
 |VRM Consortium|UniGLTF|(0.105.0)||
 |VRM Consortium|VRM Shaders|(0.105.0)||
