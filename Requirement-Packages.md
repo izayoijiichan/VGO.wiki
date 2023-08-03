@@ -16,9 +16,9 @@ If you are using Unity 2021.1.28f1 or lower.
 |:---|:---:|:---:|:---:|:---:|:---:|
 |com.unity.nuget.newtonsoft-json|Unity Technologies|NuGet|3.2.1|2 May, 2023|[link](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0)|
 |com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.4.0|30 May, 2023|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|
-|com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.6.0|28 Jul 2023|[link](https://github.com/izayoijiichan/UniShaders)|
+|com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.6.1|1 Aug2023|[link](https://github.com/izayoijiichan/UniShaders)|
 |com.izayoi.vgospringbone|Izayoi Jiichan|GitHub|1.1.2|24 Aug, 2022|[link](https://github.com/izayoijiichan/VgoSpringBone)|
-|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.13|1 Aug, 2023|[link](https://github.com/izayoijiichan/VGO)|
+|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.14|3 Aug, 2023|[link](https://github.com/izayoijiichan/VGO)|
 |com.vrmc.vrmshaders|vrm-c|GitHub|0.105.0|7 Oct, 2022|[link](https://github.com/vrm-c/UniVRM/tree/master/Assets/VRMShaders)|
 
 ### Additional Packages
@@ -26,8 +26,8 @@ If you are using Unity 2021.1.28f1 or lower.
 |package name|owner|repository|version|release date|link|remarks|
 |:---|:---:|:---:|:---:|:---:|:---:|:---|
 |jp.lilxyzw.liltoon|lilxyzw|GitHub|1.4.0|12 May, 2023|[link](https://github.com/lilxyzw/lilToon)||
-|com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|11.0.0|26 Oct, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@11.0)|URP only|
-|com.unity.render-pipelines.high-definition|Unity Technologies|Unity Registry|11.0.0|26 Oct, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@11.0)|HDRP only|
+|com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@11.0)|URP only|
+|com.unity.render-pipelines.high-definition|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@11.0)|HDRP only|
 
 ## List of Assemblies (.dll)
 
