@@ -26,8 +26,8 @@ If you are using Unity 2021.1.28f1 or lower.
 |package name|owner|repository|version|release date|link|remarks|
 |:---|:---:|:---:|:---:|:---:|:---:|:---|
 |jp.lilxyzw.liltoon|lilxyzw|GitHub|1.4.0|12 May, 2023|[link](https://github.com/lilxyzw/lilToon)||
-|com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@11.0)|URP only|
-|com.unity.render-pipelines.high-definition|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@11.0)|HDRP only|
+|com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0)|URP only|
+|com.unity.render-pipelines.high-definition|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0)|HDRP only|
 
 ## List of Assemblies (.dll)
 
