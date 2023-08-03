@@ -43,7 +43,7 @@ If you write your own script, write as follows.
         {
             VgoModelAsset vgoModelAsset = _VgoImporter.Load(_FilePath);
 
-            _VgoImporter.ReflectSkybox(Camera.main, vgoModelAsset);
+            vgoModelAsset.ReflectSkybox(Camera.main);
 
             _VgoModelAssetDisposer = vgoModelAsset;
         }
