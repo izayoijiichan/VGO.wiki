@@ -115,8 +115,8 @@ To use UniVGO, add the following settings.
 {
   "dependencies": {
     "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.4.0",
-    "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.6.0",
-    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.13",
+    "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.6.1",
+    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.14",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
     "com.unity.nuget.newtonsoft-json": "3.2.1",
     "com.unity.ugui": "1.0.0",
@@ -142,7 +142,7 @@ If you want to use URP, append the following line.
 ```json
 {
   "dependencies": {
-    "com.unity.render-pipelines.universal": "11.0.0",
+    "com.unity.render-pipelines.universal": "14.0.0",
   }
 }
 ```
@@ -157,7 +157,7 @@ If you want to use HDRP, append the following line.
 ```json
 {
   "dependencies": {
-    "com.unity.render-pipelines.high-definition": "11.0.0",
+    "com.unity.render-pipelines.high-definition": "14.0.0",
   }
 }
 ```
@@ -191,12 +191,12 @@ Packages: in Project
 |Microsoft|System.Memory (Nuget)|4.5.2|Unity 2021.1.28f1 or lower only|
 |Microsoft|System.Numerics.Vectors (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
 |Unity|Newtonsoft Json|3.2.1||
-|Unity|Universal RP|(11.0.0)|URP only|
-|Unity|High Definition RP|(11.0.0)|HDRP only|
+|Unity|Universal RP|(14.0.0)|URP only|
+|Unity|High Definition RP|(14.0.0)|HDRP only|
 |lilxyzw|lilToon|(1.4.0)|if your project use lilToon shader|
 |Izayoi Jiichan|lilToon Shader Utility|1.4.0||
-|Izayoi Jiichan|UniShaders|1.6.0||
-|Izayoi Jiichan|UniVGO 2|2.5.13||
+|Izayoi Jiichan|UniShaders|1.6.1||
+|Izayoi Jiichan|UniVGO 2|2.5.14||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
 |VRM Consortium|UniGLTF|(0.105.0)||
 |VRM Consortium|VRM Shaders|(0.105.0)||
