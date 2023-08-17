@@ -4,7 +4,11 @@
 
 Hierarchy にて 出力したい GameObject を選択します。
 
-Inspector の`Vgo Generator`の出力条件を設定します。
+Inspector の`Vgo Generator`の`Export VGO`ボタンを押下します。
+
+![image2](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Images/500_Export.png)
+
+出力条件を設定します。
 
 |名前|選択肢|
 |:---:|:---|
@@ -19,7 +23,7 @@ Unity用に最適化する場合には
 
 （既定値がそうなっています。）
 
-最後に`Export VGO`ボタンを押下します。
+最後に`Export`ボタンを押下します。
 
 エラーがなければ、VGOファイルが指定したフォルダーに出力されます。  
 エラーが発生している場合は、Console にエラー内容が表示されます。
