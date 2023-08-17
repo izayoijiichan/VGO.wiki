@@ -2,7 +2,7 @@
 
 Load `LoadScene` when using the UniVGO sample project.
 
-![image1](https://github.com/izayoijiichan/vgo2/blob/main/Documentation~/UniVGO/Images/710_Load.png)
+![image1](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Images/710_Load.png)
 
 ## 2. File settings
 
