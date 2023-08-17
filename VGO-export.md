@@ -4,7 +4,11 @@ When all settings are completed, export the VGO file (.vgo).
 
 Select the GameObject you want to output in Hierarchy.
 
-Set the export condition of Inspector's `Vgo Generator`.
+Click the `Export VGO` button of `Vgo Generator` in Inspector.
+
+![image2](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Images/500_Export.png)
+
+Set the export condition.
 
 |name|choices|
 |:---:|:---|
@@ -17,7 +21,7 @@ When optimizing for Unity, set `Geometry Coordinates` to `Left Hand` and `UV Coo
 
 (The default value is so.)
 
-Finally, click the `Export VGO` button.
+Finally, click the `Export` button.
 
 If there are no errors, the VGO file will be output to the specified folder.  
 If an error has occurred, the Console will display the details of the error.
