@@ -37,23 +37,13 @@
 
 ## Supported UniVGO versions
 
-|Unity version|render pipeline|min UniVGO version|max UniVGO version|recommended version|
-|:---:|:---:|:---:|:---:|:---:|
-|Unity 2019.4|BRP|2.0.0|2.5.1|2.5.1|
-|Unity 2019.4|URP|2.4.6|2.5.1|2.5.1|
-|Unity 2019.4|HDRP|2.4.2|2.5.1|2.5.1|
-|Unity 2020.3|BRP|2.0.0|2.5.15|2.5.15|
-|Unity 2020.3|URP|2.4.6|2.5.15|2.5.15|
-|Unity 2020.3|HDRP|2.4.2|2.5.15|2.5.15|
-|Unity 2021.3|BRP|2.0.0|2.5.15|2.5.15|
-|Unity 2021.3|URP|2.4.6|2.5.15|2.5.15|
-|Unity 2021.3|HDRP|2.4.2|2.5.15|2.5.15|
-|Unity 2022.3|BRP|2.0.0|2.5.15|2.5.15|
-|Unity 2022.3|URP|2.4.6|2.5.15|2.5.15|
-|Unity 2022.3|HDRP|2.4.2|2.5.15|2.5.15|
-|Unity 2023.1|BRP|2.0.0|2.5.15|2.5.15|
-|Unity 2023.1|URP|2.4.6|2.5.15|2.5.15|
-|Unity 2023.1|HDRP|2.4.2|2.5.15|2.5.15|
+|Unity version|min UniVGO version|max UniVGO version|recommended version|
+|:---:|:---:|:---:|:---:|
+|Unity 2019.4|2.5.1|2.5.1|2.5.1|
+|Unity 2020.3|2.5.7|2.5.15|2.5.15|
+|Unity 2021.3|2.5.7|2.5.15|2.5.15|
+|Unity 2022.3|2.5.7|2.5.15|2.5.15|
+|Unity 2023.1|2.5.7|2.5.15|2.5.15|
 
 ## UniVGO Version Features
 
