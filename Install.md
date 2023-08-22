@@ -188,7 +188,7 @@ Packages: in Project
 |package author|package name|version|remarks|
 |:--|:--|:--:|:--|
 |Microsoft|System.Buffers (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
-|Microsoft|System.Memory (Nuget)|4.5.2|Unity 2021.1.28f1 or lower only|
+|Microsoft|System.Memory (Nuget)|4.5.3|Unity 2021.1.28f1 or lower only|
 |Microsoft|System.Numerics.Vectors (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
 |Unity|Newtonsoft Json|3.2.1||
 |Unity|Universal RP|(14.0.0)|URP only|
