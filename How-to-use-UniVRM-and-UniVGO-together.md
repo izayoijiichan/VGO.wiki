@@ -48,8 +48,8 @@ The version combinations are as follows.
 |2020.3|0.109.0|2.5.1|2.5.15|OK|
 |2020.3|0.110.0|2.5.1|2.5.15|OK|
 |2020.3|0.111.0|2.5.1|2.5.15|OK|
-|2021.3|0.112.0|2.5.7|2.5.15|OK|
-|2021.3|0.113.0|2.5.7|2.5.15|OK|
+|2021.3|0.112.0|2.5.1|2.5.15|OK|
+|2021.3|0.113.0|2.5.1|2.5.15|OK|
 
 When using Unity 2020.2 or higher, 0.76.0 to 0.80.0 will cause compilation errors and is not recommended.
 
