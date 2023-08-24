@@ -11,8 +11,6 @@
 * [[System Requirements]]
 * [[Requirement Packages]]
 * [[Install]]
-* Experiments
-  * [WebP support](https://github.com/izayoijiichan/VGO/wiki/WebP-format-texture)
 * Other information
   * [[How to use UniVRM and UniVGO together]]
   * [[View the parameter data of the VGO file]]
@@ -38,3 +36,6 @@
 * [[VGO の取込（インポート）]]
 * [[VGO runtime loading]]
 * [[VGOが利用可能なサービス]]
+
+## Experiments
+* [WebP support](https://github.com/izayoijiichan/VGO/wiki/WebP-format-texture)
