@@ -213,7 +213,7 @@ Packages: in Project
 |lilxyzw|lilToon|(1.4.0)|if your project use lilToon shader|
 |Izayoi Jiichan|lilToon Shader Utility|1.4.0||
 |Izayoi Jiichan|UniShaders|1.6.1||
-|Izayoi Jiichan|UniVGO|2.5.15||
+|Izayoi Jiichan|UniVGO|2.5.16||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
 |VRM Consortium|UniGLTF|(0.105.0)||
 |VRM Consortium|VRM Shaders|(0.105.0)||
