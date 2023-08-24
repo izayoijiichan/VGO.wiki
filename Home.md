@@ -4,7 +4,6 @@
 * [[Install]]
 * Other information
   * [[How to use UniVRM and UniVGO together]]
-  * [[View the parameter data of the VGO file]]
 
 ## Usage
 * [[Basic matters]]
@@ -15,7 +14,6 @@
 * [[VGO export]]
 * [[VGO import]]
 * [[VGO runtime loading]]
-* [[VGO Available Services]]
 
 ## 使用方法（日本語）
 * [[Basic matters]]
@@ -26,6 +24,13 @@
 * [[VGO の出力（エクスポート）]]
 * [[VGO の取込（インポート）]]
 * [[VGO runtime loading]]
+
+## Tools & Services
+* [[View the parameter data of the VGO file]]
+* [[VGO Available Services]]
+
+## ツール＆サービス（日本語）
+* [[View the parameter data of the VGO file]]
 * [[VGOが利用可能なサービス]]
 
 ## Experiments
