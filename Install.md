@@ -68,7 +68,7 @@ Add the Define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) y
 |VRMC_VRMSHADERS_0_72_OR_NEWER|0.72.0|0.78.0|
 |VRMC_VRMSHADERS_0_79_OR_NEWER|0.79.0|0.84.0|
 |VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|0.103.0|
-|VRMC_VRMSHADERS_0_104_OR_NEWER|0.104.0|(0.113.0)|
+|VRMC_VRMSHADERS_0_104_OR_NEWER|0.104.0|(0.114.0)|
 
 Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you are using.
 
@@ -116,7 +116,7 @@ To use UniVGO, add the following settings.
   "dependencies": {
     "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.4.0",
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.6.1",
-    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.15",
+    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.16",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
     "com.unity.nuget.newtonsoft-json": "3.2.1",
     "com.unity.ugui": "1.0.0",
@@ -133,6 +133,23 @@ If you want to use lilToon shader, append the following line.
 {
   "dependencies": {
     "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.4.0",
+  }
+}
+```
+
+If you are using Unity 2021.2 or higher and you want to use WebP, append the line "org.nuget.sixlabors.imagesharp".
+
+```json
+{
+  "scopedRegistries": [
+    {
+      "name": "Unity NuGet",
+      "url": "https://unitynuget-registry.azurewebsites.net",
+      "scopes": ["org.nuget"]
+    }
+  ],
+  "dependencies": {
+    "org.nuget.sixlabors.imagesharp": "2.1.5",
   }
 }
 ```
