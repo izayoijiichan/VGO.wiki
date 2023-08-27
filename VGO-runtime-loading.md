@@ -37,7 +37,7 @@ If you write your own script, write as follows.
         [SerializeField]
         private string _FilePath = string.Empty;
 
-        private IDisposable? _VgoModelAssetDisposer;
+        private VgoModelAsset? _VgoModelAsset = null;
 
         private void Start()
         {
@@ -47,12 +47,22 @@ If you write your own script, write as follows.
 
             vgoModelAsset.ReflectSkybox(Camera.main);
 
-            _VgoModelAssetDisposer = vgoModelAsset;
+            _VgoModelAsset = vgoModelAsset;
         }
+
+        // When using stream (FileStream, MemoryStream, etc...)
+        //private async Task Start()
+        //{
+        //    using var vgoStream = new FileStream(_FilePath, FileMode.Open, FileAccess.Read);
+        //
+        //    _VgoModelAsset = await _VgoImporter.LoadAsync(vgoStream);
+        //
+        //    vgoStream.Dispose();
+        //}
 
         private void OnDestroy()
         {
-            _VgoModelAssetDisposer?.Dispose();
+            _VgoModelAsset?.Dispose();
         }
     }
 ~~~
