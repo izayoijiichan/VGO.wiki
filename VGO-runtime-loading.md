@@ -55,7 +55,7 @@ If you write your own script, write as follows.
         //{
         //    using var vgoStream = new FileStream(_FilePath, FileMode.Open, FileAccess.Read);
         //
-        //    _VgoModelAsset = await _VgoImporter.LoadAsync(vgoStream);
+        //    _VgoModelAsset = await _VgoImporter.LoadAsync(vgoStream, cancellationToken);
         //
         //    vgoStream.Dispose();
         //}
