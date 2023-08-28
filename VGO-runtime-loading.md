@@ -2,14 +2,12 @@
 
 Load `LoadScene` when using the UniVGO sample project.
 
-![image1](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Images/710_Load.png)
+![image1](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Images/721_Hierarchy.png)
 
 ## 2. File settings
 
 Select the `VgoLoader` game object in `Hierarchy`,  
 In `Inspector`, enter the full path of the VGO file you want to load at runtime in `Local File Path`.
-
-![image1](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Images/721_Hierarchy.png)
 
 ![image1](https://github.com/izayoijiichan/VGO/blob/main/Documentation~/UniVGO/Images/722_Inspector.png)
 
