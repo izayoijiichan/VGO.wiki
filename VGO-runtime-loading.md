@@ -30,10 +30,10 @@ If you write your own script, write as follows.
 
     public class VgoRuntimeLoader : MonoBehaviour
     {
-        private readonly VgoImporter _VgoImporter = new();
-
         [SerializeField]
         private string _FilePath = string.Empty;
+
+        private readonly VgoImporter _VgoImporter = new();
 
         private VgoModelAsset? _VgoModelAsset = null;
 
