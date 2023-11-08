@@ -76,7 +76,7 @@ Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you a
 |:--|:--:|:--:|
 |LILTOON_1_2_12_OR_OLDER|(1.2.0)|1.2.12|
 |LILTOON_1_3_0_OR_NEWER|1.3.0|1.3.7|
-|LILTOON_1_4_0_OR_NEWER|1.4.0|(1.4.0)|
+|LILTOON_1_4_0_OR_NEWER|1.4.0|(1.4.1)|
 
 Click `Apply` button.
 
@@ -114,9 +114,9 @@ To use UniVGO, add the following settings.
 ```json
 {
   "dependencies": {
-    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.4.0",
+    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.4.1",
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.6.1",
-    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.18",
+    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.19",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
     "com.unity.nuget.newtonsoft-json": "3.2.1",
     "com.unity.ugui": "1.0.0",
@@ -132,7 +132,7 @@ If you want to use lilToon shader, append the following line.
 ```json
 {
   "dependencies": {
-    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.4.0",
+    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.4.1",
   }
 }
 ```
@@ -210,10 +210,10 @@ Packages: in Project
 |Unity|Newtonsoft Json|3.2.1||
 |Unity|Universal RP|(14.0.0)|URP only|
 |Unity|High Definition RP|(14.0.0)|HDRP only|
-|lilxyzw|lilToon|(1.4.0)|if your project use lilToon shader|
-|Izayoi Jiichan|lilToon Shader Utility|1.4.0||
+|lilxyzw|lilToon|(1.4.1)|if your project use lilToon shader|
+|Izayoi Jiichan|lilToon Shader Utility|1.4.1||
 |Izayoi Jiichan|UniShaders|1.6.1||
-|Izayoi Jiichan|UniVGO|2.5.18||
+|Izayoi Jiichan|UniVGO|2.5.19||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
 |VRM Consortium|UniGLTF|(0.105.0)||
 |VRM Consortium|VRM Shaders|(0.105.0)||
