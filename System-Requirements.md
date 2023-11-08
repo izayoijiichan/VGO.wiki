@@ -40,13 +40,13 @@
 |Unity version|min UniVGO version|max UniVGO version|recommended version|
 |:---:|:---:|:---:|:---:|
 |Unity 2019.4|2.5.1|2.5.1|2.5.1|
-|Unity 2020.3|2.5.1|2.5.18|2.5.18|
-|Unity 2021.3|2.5.7|2.5.18|2.5.18|
-|Unity 2022.3|2.5.7|2.5.18|2.5.18|
-|Unity 2023.1|2.5.7|2.5.18|2.5.18|
+|Unity 2020.3|2.5.1|2.5.19|2.5.19|
+|Unity 2021.3|2.5.7|2.5.19|2.5.19|
+|Unity 2022.3|2.5.7|2.5.19|2.5.19|
+|Unity 2023.1|2.5.7|2.5.19|2.5.19|
 
 ## UniVGO Version Features
 
 |UniVGO version|features|
 |:---:|:---:|
-|2.5.18|latest (recommend)|
+|2.5.19|latest (recommend)|
