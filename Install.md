@@ -123,7 +123,6 @@ To use UniVGO, add the following settings.
     "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.20",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
     "com.unity.nuget.newtonsoft-json": "3.2.1",
-    "com.unity.ugui": "1.0.0",
     "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.105.0",
   }
 }
