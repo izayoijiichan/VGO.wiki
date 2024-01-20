@@ -13,6 +13,7 @@ Install one of Unity Editor on Unity Hub.
 |2021.3.0f1||
 |2022.3.0f1|recommended|
 |2023.1.0f1|recommended|
+|2023.2.0f1|recommended|
 
 If you don't see the version you're looking for in Unity Hub, install it via the [Unity Download Archive](https://unity.com/releases/editor/archive).
 
@@ -76,7 +77,10 @@ Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you a
 |:--|:--:|:--:|
 |LILTOON_1_2_12_OR_OLDER|(1.2.0)|1.2.12|
 |LILTOON_1_3_0_OR_NEWER|1.3.0|1.3.7|
-|LILTOON_1_4_0_OR_NEWER|1.4.0|(1.4.1)|
+|LILTOON_1_4_0_OR_NEWER|1.4.0|1.4.1|
+|LILTOON_1_5_0_OR_NEWER|1.5.0|1.5.2|
+|LILTOON_1_6_0_OR_NEWER|1.6.0|1.6.0|
+|LILTOON_1_7_0_OR_NEWER|1.7.0|(1.7.2)|
 
 Click `Apply` button.
 
@@ -114,9 +118,9 @@ To use UniVGO, add the following settings.
 ```json
 {
   "dependencies": {
-    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.4.1",
+    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.7.0",
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.6.1",
-    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.19",
+    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.20",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
     "com.unity.nuget.newtonsoft-json": "3.2.1",
     "com.unity.ugui": "1.0.0",
@@ -132,7 +136,7 @@ If you want to use lilToon shader, append the following line.
 ```json
 {
   "dependencies": {
-    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.4.1",
+    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.7.2",
   }
 }
 ```
@@ -149,7 +153,7 @@ If you are using Unity 2021.2 or higher and you want to use WebP, append the lin
     }
   ],
   "dependencies": {
-    "org.nuget.sixlabors.imagesharp": "2.1.5",
+    "org.nuget.sixlabors.imagesharp": "2.1.6",
   }
 }
 ```
@@ -168,6 +172,7 @@ If you want to use URP, append the following line.
 - [Universal RP 12.1 for Unity 2021.3](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@12.1/changelog/CHANGELOG.html)
 - [Universal RP 14.0 for Unity 2022.3](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/changelog/CHANGELOG.html)
 - [Universal RP 15.0 for Unity 2023.1](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@15.0/changelog/CHANGELOG.html)
+- [Universal RP 16.0 for Unity 2023.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@16.0/changelog/CHANGELOG.html)
 
 If you want to use HDRP, append the following line.
 
@@ -183,6 +188,7 @@ If you want to use HDRP, append the following line.
 - [High Definition RP 12.1 for Unity 2021.3](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@12.1/changelog/CHANGELOG.html)
 - [High Definition RP 14.0 for Unity 2022.3](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/changelog/CHANGELOG.html)
 - [High Definition RP 15.0 for Unity 2023.1](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@15.0/changelog/CHANGELOG.html)
+- [High Definition RP 16.0 for Unity 2023.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@16.0/changelog/CHANGELOG.html)
 
 ## 4. Confirmation of installation completion
 
@@ -210,10 +216,10 @@ Packages: in Project
 |Unity|Newtonsoft Json|3.2.1||
 |Unity|Universal RP|(14.0.0)|URP only|
 |Unity|High Definition RP|(14.0.0)|HDRP only|
-|lilxyzw|lilToon|(1.4.1)|if your project use lilToon shader|
-|Izayoi Jiichan|lilToon Shader Utility|1.4.1||
+|lilxyzw|lilToon|(1.7.2)|if your project use lilToon shader|
+|Izayoi Jiichan|lilToon Shader Utility|1.7.0||
 |Izayoi Jiichan|UniShaders|1.6.1||
-|Izayoi Jiichan|UniVGO|2.5.19||
+|Izayoi Jiichan|UniVGO|2.5.20||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
 |VRM Consortium|UniGLTF|(0.105.0)||
 |VRM Consortium|VRM Shaders|(0.105.0)||
