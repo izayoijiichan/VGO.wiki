@@ -9,7 +9,7 @@ Install one of Unity Editor on Unity Hub.
 |Unity version|remarks|
 |:---|:---:|
 |2019.4.0f1|(expired)|
-|2020.3.0f1||
+|2020.3.0f1|(expired)|
 |2021.3.0f1||
 |2022.3.0f1|recommended|
 |2023.1.0f1|recommended|
