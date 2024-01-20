@@ -4,8 +4,8 @@ The contents described in this manual are for the following versions.
 
 |No|item|min value|max value|
 |:---:|:---|:---:|:---:|
-|1|Unity version|2019.4|2023.1|
-|2|UniVGO version|2.4.11|2.5.11|
+|1|Unity version|2019.4|2023.2|
+|2|UniVGO version|2.4.11|2.5.20|
 |3|VGO spec version|2.4|2.5|
 
 ### Supported Unity components
@@ -55,6 +55,6 @@ The supported shaders are as follows.
 |20|HDRP|HDRP/Lit|HD Render Pipeline Lit shader|||
 |21|HDRP|HDRP/Eye|HD Render Pipeline Eye shader|||
 |22|HDRP|HDRP/Hair|HD Render Pipeline Hair shader|||
-|23|BRP/URP/HDRP|lilToon|lilToon shader|1.2|1.4|
+|23|BRP/URP/HDRP|lilToon|lilToon shader|1.2|1.7|
 
 - Skybox / Cubemap is not supported.
