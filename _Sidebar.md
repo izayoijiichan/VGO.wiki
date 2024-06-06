@@ -4,7 +4,7 @@
 ![VGO](https://img.shields.io/badge/VGO-2.5-8EAC50.svg?style=flat)
 [![UniVGO](https://img.shields.io/github/v/release/izayoijiichan/VGO?label=UniVGO)](https://github.com/izayoijiichan/VGO/releases)
 ![Unity](https://img.shields.io/badge/Unity-2021%7e6000-2196F3.svg?logo=unity&style=flat)
-![C#](https://img.shields.io/badge/C%23-8.0%7e9.0-058E0C.svg?logo=csharp&style=flat)
+![C#](https://img.shields.io/badge/C%23-9.0-058E0C.svg?logo=csharp&style=flat)
 ![license](https://img.shields.io/github/license/izayoijiichan/VGO)
 
 ## Installation
