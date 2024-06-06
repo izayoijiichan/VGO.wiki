@@ -8,6 +8,7 @@
 |Unity 2022.3||
 |Unity 2023.1||
 |Unity 2023.2||
+|Unity 6000.0||
 
 ## Supported Render Pipelines
 
@@ -46,6 +47,7 @@
 |Unity 2022.3|2.5.7|2.5.20|2.5.20|
 |Unity 2023.1|2.5.7|2.5.20|2.5.20|
 |Unity 2023.2|2.5.7|2.5.20|2.5.20|
+|Unity 6000.0|2.5.7|2.5.20|2.5.20|
 
 ## UniVGO Version Features
 
