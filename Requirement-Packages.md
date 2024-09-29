@@ -25,7 +25,7 @@ If you are using Unity 2021.1.28f1 or lower.
 
 |package name|owner|repository|version|release date|link|remarks|
 |:---|:---:|:---:|:---:|:---:|:---:|:---|
-|jp.lilxyzw.liltoon|lilxyzw|GitHub|1.7.2|18 Jan, 2024|[link](https://github.com/lilxyzw/lilToon)||
+|jp.lilxyzw.liltoon|lilxyzw|GitHub|1.7.3|8 Aug, 2024|[link](https://github.com/lilxyzw/lilToon)||
 |org.nuget.sixlabors.imagesharp|SixLabors|NuGet|2.1.6|30 Aug, 2023|[link](https://www.nuget.org/packages/SixLabors.ImageSharp/)|for WebP|
 |com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0)|URP only|
 |com.unity.render-pipelines.high-definition|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0)|HDRP only|
