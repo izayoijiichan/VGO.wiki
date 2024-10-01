@@ -48,20 +48,20 @@ The version combinations are as follows.
 |2020.3|0.109.0|2.5.1|2.5.20|OK|
 |2020.3|0.110.0|2.5.1|2.5.20|OK|
 |2020.3|0.111.0|2.5.1|2.5.20|OK|
-|2021.3|0.112.0|2.5.1|2.5.20|OK|
-|2021.3|0.113.0|2.5.1|2.5.20|OK|
-|2021.3|0.114.0|2.5.1|2.5.20|OK|
-|2021.3|0.115.0|2.5.1|2.5.20|OK|
-|2021.3|0.116.0|2.5.1|2.5.20|OK|
-|2021.3|0.117.0|2.5.1|2.5.20|OK|
-|2021.3|0.118.0|2.5.1|2.5.20|OK|
-|2021.3|0.119.0|2.5.1|2.5.20|OK|
-|2021.3|0.120.0|2.5.1|2.5.20|OK|
-|2021.3|0.121.0|2.5.1|2.5.20|OK|
-|2021.3|0.122.0|2.5.1|2.5.20|OK|
-|2021.3|0.123.0|2.5.1|2.5.20|OK|
-|2021.3|0.124.0|2.5.1|2.5.20|OK|
-|2021.3|0.124.2|2.5.1|2.5.20|OK|
+|2021.3|0.112.0|2.5.1|2.5.21|OK|
+|2021.3|0.113.0|2.5.1|2.5.21|OK|
+|2021.3|0.114.0|2.5.1|2.5.21|OK|
+|2021.3|0.115.0|2.5.1|2.5.21|OK|
+|2021.3|0.116.0|2.5.1|2.5.21|OK|
+|2021.3|0.117.0|2.5.1|2.5.21|OK|
+|2021.3|0.118.0|2.5.1|2.5.21|OK|
+|2021.3|0.119.0|2.5.1|2.5.21|OK|
+|2021.3|0.120.0|2.5.1|2.5.21|OK|
+|2021.3|0.121.0|2.5.1|2.5.21|OK|
+|2021.3|0.122.0|2.5.1|2.5.21|OK|
+|2021.3|0.123.0|2.5.1|2.5.21|OK|
+|2021.3|0.124.0|2.5.1|2.5.21|OK|
+|2021.3|0.124.2|2.5.1|2.5.21|OK|
 
 When using Unity 2020.2 or higher, 0.76.0 to 0.80.0 will cause compilation errors and is not recommended.
 
@@ -113,6 +113,22 @@ Write the following in `<Project>/Packages/package.json`.
     "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.81.0",
     "com.vrmc.vrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM10#v0.81.0",
     "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.81.0",
+    ///
+  }
+}
+```
+
+### 2-C. When using UniVRM 0.125.0 to 0.127.0
+
+Write the following in `<Project>/Packages/package.json`.
+
+```json
+{
+  "dependencies": {
+    ///
+    "com.vrmc.gltf": "https://github.com/vrm-c/UniVRM.git?path=/Assets/UniGLTF#v0.125.0",
+    "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.125.0",
+    "com.vrmc.vrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM10#v0.125.0",
     ///
   }
 }
