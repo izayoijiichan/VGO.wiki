@@ -5,7 +5,7 @@ The contents described in this manual are for the following versions.
 |No|item|min value|max value|
 |:---:|:---|:---:|:---:|
 |1|Unity version|2019.4|6000.0|
-|2|UniVGO version|2.4.11|2.5.20|
+|2|UniVGO version|2.4.11|2.5.21|
 |3|VGO spec version|2.4|2.5|
 
 ### Supported Unity components
