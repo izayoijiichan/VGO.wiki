@@ -15,7 +15,6 @@ If you are using Unity 2021.1.28f1 or lower.
 |package name|owner|repository|version|release date|link|
 |:---|:---:|:---:|:---:|:---:|:---:|
 |com.unity.nuget.newtonsoft-json|Unity Technologies|NuGet|3.2.1|2 May, 2023|[link](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0)|
-|com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.7.0|18 Jan, 2024|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|
 |com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.6.1|1 Aug, 2023|[link](https://github.com/izayoijiichan/UniShaders)|
 |com.izayoi.vgospringbone|Izayoi Jiichan|GitHub|1.1.2|24 Aug, 2022|[link](https://github.com/izayoijiichan/VgoSpringBone)|
 |com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.20|20 Jan, 2024|[link](https://github.com/izayoijiichan/VGO)|
@@ -25,6 +24,7 @@ If you are using Unity 2021.1.28f1 or lower.
 
 |package name|owner|repository|version|release date|link|remarks|
 |:---|:---:|:---:|:---:|:---:|:---:|:---|
+|com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.7.0|18 Jan, 2024|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|
 |jp.lilxyzw.liltoon|lilxyzw|GitHub|1.7.3|8 Aug, 2024|[link](https://github.com/lilxyzw/lilToon)||
 |org.nuget.sixlabors.imagesharp|SixLabors|NuGet|2.1.6|30 Aug, 2023|[link](https://www.nuget.org/packages/SixLabors.ImageSharp/)|for WebP|
 |com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0)|URP only|
