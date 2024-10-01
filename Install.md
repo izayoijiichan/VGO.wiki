@@ -12,8 +12,9 @@ Install one of Unity Editor on Unity Hub.
 |2020.3.0f1|(expired)|
 |2021.3.0f1||
 |2022.3.0f1|recommended|
-|2023.1.0f1|recommended|
-|2023.2.0f1|recommended|
+|2023.1.0f1||
+|2023.2.0f1||
+|6000.0.0f1|recommended|
 
 If you don't see the version you're looking for in Unity Hub, install it via the [Unity Download Archive](https://unity.com/releases/editor/archive).
 
@@ -69,7 +70,7 @@ Add the Define symbol to match the version of VRMShaders (com.vrmc.vrmshaders) y
 |VRMC_VRMSHADERS_0_72_OR_NEWER|0.72.0|0.78.0|
 |VRMC_VRMSHADERS_0_79_OR_NEWER|0.79.0|0.84.0|
 |VRMC_VRMSHADERS_0_85_OR_NEWER|0.85.0|0.103.0|
-|VRMC_VRMSHADERS_0_104_OR_NEWER|0.104.0|(0.117.0)|
+|VRMC_VRMSHADERS_0_104_OR_NEWER|0.104.0|(0.124.2)|
 
 Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you are using.
 
@@ -80,7 +81,7 @@ Add the Define symbol to match the version of lilToon (jp.lilxyzw.liltoon) you a
 |LILTOON_1_4_0_OR_NEWER|1.4.0|1.4.1|
 |LILTOON_1_5_0_OR_NEWER|1.5.0|1.5.2|
 |LILTOON_1_6_0_OR_NEWER|1.6.0|1.6.0|
-|LILTOON_1_7_0_OR_NEWER|1.7.0|(1.7.2)|
+|LILTOON_1_7_0_OR_NEWER|1.7.0|(1.7.3)|
 
 Click `Apply` button.
 
@@ -118,12 +119,10 @@ To use UniVGO, add the following settings.
 ```json
 {
   "dependencies": {
-    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.7.0",
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.6.1",
     "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.20",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
     "com.unity.nuget.newtonsoft-json": "3.2.1",
-    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.105.0",
   }
 }
 ```
@@ -135,7 +134,68 @@ If you want to use lilToon shader, append the following line.
 ```json
 {
   "dependencies": {
-    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.7.2",
+    "com.izayoi.liltoon.shader.utility": "https://github.com/izayoijiichan/lilToonShaderUtility.git#v1.7.0",
+    "jp.lilxyzw.liltoon": "https://github.com/lilxyzw/lilToon.git?path=Assets/lilToon#1.7.3",
+  }
+}
+```
+
+If you use UniUnlit, add the following line.
+
+```json
+{
+  "dependencies": {
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.124.2",
+  }
+}
+```
+
+If you are using UniVRM 0.125 or higher, add the following instead of the above.
+
+```json
+{
+  "dependencies": {
+    "com.vrmc.gltf": "https://github.com/vrm-c/UniVRM.git?path=/Assets/UniGLTF#v0.125.0",
+  }
+}
+```
+
+If you use MToon 0.x, add the following line.
+
+```json
+{
+  "dependencies": {
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.124.2",
+  }
+}
+```
+
+If you are using UniVRM 0.125 or higher, add the following instead of the above.
+
+```json
+{
+  "dependencies": {
+    "com.vrmc.univrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM#v0.125.0",
+  }
+}
+```
+
+If you use MToon 1.0, add the following line.
+
+```json
+{
+  "dependencies": {
+    "com.vrmc.vrmshaders": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRMShaders#v0.124.2",
+  }
+}
+```
+
+If you are using UniVRM 0.125 or higher, add the following instead of the above.
+
+```json
+{
+  "dependencies": {
+    "com.vrmc.vrm": "https://github.com/vrm-c/UniVRM.git?path=/Assets/VRM10#v0.125.0",
   }
 }
 ```
@@ -172,6 +232,7 @@ If you want to use URP, append the following line.
 - [Universal RP 14.0 for Unity 2022.3](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/changelog/CHANGELOG.html)
 - [Universal RP 15.0 for Unity 2023.1](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@15.0/changelog/CHANGELOG.html)
 - [Universal RP 16.0 for Unity 2023.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@16.0/changelog/CHANGELOG.html)
+- [Universal RP 17.0 for Unity 6000.0](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/changelog/CHANGELOG.html)
 
 If you want to use HDRP, append the following line.
 
@@ -188,6 +249,7 @@ If you want to use HDRP, append the following line.
 - [High Definition RP 14.0 for Unity 2022.3](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0/changelog/CHANGELOG.html)
 - [High Definition RP 15.0 for Unity 2023.1](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@15.0/changelog/CHANGELOG.html)
 - [High Definition RP 16.0 for Unity 2023.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@16.0/changelog/CHANGELOG.html)
+- [High Definition RP 17.0 for Unity 6000.0](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/changelog/CHANGELOG.html)
 
 ## 4. Confirmation of installation completion
 
@@ -215,13 +277,13 @@ Packages: in Project
 |Unity|Newtonsoft Json|3.2.1||
 |Unity|Universal RP|(14.0.0)|URP only|
 |Unity|High Definition RP|(14.0.0)|HDRP only|
-|lilxyzw|lilToon|(1.7.2)|if your project use lilToon shader|
+|lilxyzw|lilToon|(1.7.3)|if your project use lilToon shader|
 |Izayoi Jiichan|lilToon Shader Utility|1.7.0||
 |Izayoi Jiichan|UniShaders|1.6.1||
-|Izayoi Jiichan|UniVGO|2.5.20||
+|Izayoi Jiichan|UniVGO|2.5.21||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
-|VRM Consortium|UniGLTF|(0.105.0)||
-|VRM Consortium|VRM Shaders|(0.105.0)||
+|VRM Consortium|UniGLTF|(0.124.2)||
+|VRM Consortium|VRM Shaders|(0.124.2)||
 
 ## 5. Causes of installation errors
 
