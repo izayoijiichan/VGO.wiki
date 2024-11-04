@@ -288,7 +288,7 @@ Packages: in Project
 |Unity|Newtonsoft Json|3.2.1||
 |Unity|Universal RP|(14.0.0)|URP only|
 |Unity|High Definition RP|(14.0.0)|HDRP only|
-|CyberAgent|NOVA Shader|(2.4.0)|if your project use NOVA Shader|
+|CyberAgent|NOVA Shader|(2.4.0)|if your project use NOVA Shader (URP only)|
 |lilxyzw|lilToon|(1.7.3)|if your project use lilToon shader|
 |Izayoi Jiichan|lilToon Shader Utility|1.7.0||
 |Izayoi Jiichan|NOVA Shader Utility|2.4.0||
