@@ -41,7 +41,7 @@ If you are using Unity 2021.1.28f1 or lower.
 |MToon|com.vrmc.vrmshaders|MToon shader utility|*|*|
 |MToon.Editor|com.vrmc.vrmshaders|MToon shader setting utility|-|-|
 |NewtonVgo|com.izayoi.univgo|for Newton.JSON vgo program|*|*|
-|Nova|jp.co.cyberagent.nova|NOVA shader utility|*|*|
+|Nova|jp.co.cyberagent.nova|NOVA shader utility|-|-|
 |Nova.Editor|jp.co.cyberagent.nova|NOVA shader setting utility|-|-|
 |NovaShader.Utility|com.izayoi.nova.shader.utility|NOVA shader utility|*|*|
 |UniShader.HDRP.Utility|com.izayoi.unishaders|HDRP shader utility|*|*|
