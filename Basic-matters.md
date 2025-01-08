@@ -56,5 +56,6 @@ The supported shaders are as follows.
 |21|HDRP|HDRP/Eye|HD Render Pipeline Eye shader|||
 |22|HDRP|HDRP/Hair|HD Render Pipeline Hair shader|||
 |23|BRP/URP/HDRP|lilToon|lilToon shader|1.2|1.7|
+|24|URP|NOVA|NOVA shader|2.4|2.4|
 
 - Skybox / Cubemap is not supported.
