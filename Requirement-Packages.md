@@ -24,8 +24,8 @@ If you are using Unity 2021.1.28f1 or lower.
 |package name|owner|repository|version|release date|link|remarks|
 |:---|:---:|:---:|:---:|:---:|:---:|:---|
 |com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.7.0|18 Jan, 2024|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|lilToon|
-|com.izayoi.nova.shader.utility|Izayoi Jiichan|GitHub|2.4.0|4 Nov, 2024|[link](https://github.com/izayoijiichan/NovaShaderUtility)|lilToon|
-|jp.co.cyberagent.nova|Cyber Agent|GitHub|2.4.0|8 Aug, 2024|[link](https://github.com/CyberAgentGameEntertainment/NovaShader)|lilToon|
+|com.izayoi.nova.shader.utility|Izayoi Jiichan|GitHub|2.4.0|4 Nov, 2024|[link](https://github.com/izayoijiichan/NovaShaderUtility)|NOVA shader|
+|jp.co.cyberagent.nova|Cyber Agent|GitHub|2.4.0|8 Aug, 2024|[link](https://github.com/CyberAgentGameEntertainment/NovaShader)|NOVA shader|
 |jp.lilxyzw.liltoon|lilxyzw|GitHub|1.7.3|8 Aug, 2024|[link](https://github.com/lilxyzw/lilToon)|lilToon|
 |com.vrmc.vrmshaders|vrm-c|GitHub|0.124.2|23 Jul, 2024|[link](https://github.com/vrm-c/UniVRM/tree/master/Assets/VRMShaders)|MToon|
 |com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0)|URP only|
