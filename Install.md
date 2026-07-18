@@ -11,10 +11,15 @@ Install one of Unity Editor on Unity Hub.
 |2019.4.0f1|(expired)|
 |2020.3.0f1|(expired)|
 |2021.3.0f1|(expired)|
-|2022.3.0f1|recommended|
-|2023.1.0f1||
-|2023.2.0f1||
-|6000.0.0f1|recommended|
+|2022.3.0f1||
+|2023.1.0f1|(expired)|
+|2023.2.0f1|(expired)|
+|6000.0.0f1||
+|6000.1.0f1||
+|6000.2.0f1||
+|6000.3.5f2||
+|6000.4.0f1||
+|6000.5.0f1||
 
 If you don't see the version you're looking for in Unity Hub, install it via the [Unity Download Archive](https://unity.com/releases/editor/archive).
 
@@ -120,9 +125,9 @@ To use UniVGO, add the following settings.
 {
   "dependencies": {
     "com.izayoi.unishaders": "https://github.com/izayoijiichan/UniShaders.git#v1.6.1",
-    "com.izayoi.univgo": "https://github.com/izayoijiican/VGO.git#v2.5.22",
+    "com.izayoi.univgo": "https://github.com/izayoijiichan/VGO.git#v2.5.23",
     "com.izayoi.vgospringbone": "https://github.com/izayoijiichan/VgoSpringBone.git#v1.1.2",
-    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.nuget.newtonsoft-json": "3.2.2",
   }
 }
 ```
@@ -233,7 +238,7 @@ If you want to use URP, append the following line.
 ```json
 {
   "dependencies": {
-    "com.unity.render-pipelines.universal": "14.0.0",
+    "com.unity.render-pipelines.universal": "17.0.0",
   }
 }
 ```
@@ -244,13 +249,18 @@ If you want to use URP, append the following line.
 - [Universal RP 15.0 for Unity 2023.1](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@15.0/changelog/CHANGELOG.html)
 - [Universal RP 16.0 for Unity 2023.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@16.0/changelog/CHANGELOG.html)
 - [Universal RP 17.0 for Unity 6000.0](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.0/changelog/CHANGELOG.html)
+- [Universal RP 17.1 for Unity 6000.1](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.1/changelog/CHANGELOG.html)
+- [Universal RP 17.2 for Unity 6000.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.2/changelog/CHANGELOG.html)
+- [Universal RP 17.3 for Unity 6000.3](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.3/changelog/CHANGELOG.html)
+- [Universal RP 17.4 for Unity 6000.4](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.4/changelog/CHANGELOG.html)
+- [Universal RP 17.5 for Unity 6000.5](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.5/changelog/CHANGELOG.html)
 
 If you want to use HDRP, append the following line.
 
 ```json
 {
   "dependencies": {
-    "com.unity.render-pipelines.high-definition": "14.0.0",
+    "com.unity.render-pipelines.high-definition": "17.0.0",
   }
 }
 ```
@@ -261,6 +271,11 @@ If you want to use HDRP, append the following line.
 - [High Definition RP 15.0 for Unity 2023.1](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@15.0/changelog/CHANGELOG.html)
 - [High Definition RP 16.0 for Unity 2023.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@16.0/changelog/CHANGELOG.html)
 - [High Definition RP 17.0 for Unity 6000.0](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/changelog/CHANGELOG.html)
+- [High Definition RP 17.1 for Unity 6000.1](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.1/changelog/CHANGELOG.html)
+- [High Definition RP 17.2 for Unity 6000.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.2/changelog/CHANGELOG.html)
+- [High Definition RP 17.3 for Unity 6000.3](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.3/changelog/CHANGELOG.html)
+- [High Definition RP 17.4 for Unity 6000.4](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.4/changelog/CHANGELOG.html)
+- [High Definition RP 17.5 for Unity 6000.5](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.5/changelog/CHANGELOG.html)
 
 ## 4. Confirmation of installation completion
 
@@ -285,15 +300,15 @@ Packages: in Project
 |Microsoft|System.Buffers (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
 |Microsoft|System.Memory (Nuget)|4.5.3|Unity 2021.1.28f1 or lower only|
 |Microsoft|System.Numerics.Vectors (Nuget)|4.4.0|Unity 2021.1.28f1 or lower only|
-|Unity|Newtonsoft Json|3.2.1||
-|Unity|Universal RP|(14.0.0)|URP only|
-|Unity|High Definition RP|(14.0.0)|HDRP only|
+|Unity|Newtonsoft Json|3.2.2||
+|Unity|Universal RP|(17.0.0)|URP only|
+|Unity|High Definition RP|(17.0.0)|HDRP only|
 |CyberAgent|NOVA Shader|(2.4.0)|if your project use NOVA Shader (URP only)|
 |lilxyzw|lilToon|(1.7.3)|if your project use lilToon shader|
 |Izayoi Jiichan|lilToon Shader Utility|1.7.0||
 |Izayoi Jiichan|NOVA Shader Utility|2.4.0||
 |Izayoi Jiichan|UniShaders|1.6.1||
-|Izayoi Jiichan|UniVGO|2.5.22||
+|Izayoi Jiichan|UniVGO|2.5.23||
 |Izayoi Jiichan|VgoSpringBone|1.1.2||
 |VRM Consortium|UniGLTF|(0.124.2)||
 |VRM Consortium|VRM Shaders|(0.124.2)||
