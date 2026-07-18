@@ -37,6 +37,7 @@ Download one of the UniVGO sample projects.
 |2021.3.0f1|URP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.urp)|
 |2021.3.0f1|HDRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2021.3.hdrp)|
 |2022.3.0f1|BRP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity2022.3.brp)|
+|6000.5.0f1|URP|[Link](https://github.com/izayoijiichan/univgo2.sample.unity.project/tree/unity6.5.brp)|
 
 ### 3-2. Load project
 
