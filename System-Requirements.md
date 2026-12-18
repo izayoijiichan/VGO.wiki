@@ -9,6 +9,13 @@
 |Unity 2023.1||
 |Unity 2023.2||
 |Unity 6000.0||
+|Unity 6000.1||
+|Unity 6000.2||
+|Unity 6000.3||
+|Unity 6000.4||
+|Unity 6000.5||
+|Unity 6000.6||
+|Unity 6000.7||
 
 ## Supported Render Pipelines
 
