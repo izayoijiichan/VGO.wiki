@@ -16,17 +16,17 @@ If you are using Unity 2021.1.28f1 or lower.
 |:---|:---:|:---:|:---:|:---:|:---:|
 |com.unity.nuget.newtonsoft-json|Unity Technologies|NuGet|3.2.2|27 Oct, 2025|[link](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.0)|
 |com.izayoi.unishaders|Izayoi Jiichan|GitHub|1.6.1|1 Aug, 2023|[link](https://github.com/izayoijiichan/UniShaders)|
-|com.izayoi.vgospringbone|Izayoi Jiichan|GitHub|1.1.2|24 Aug, 2022|[link](https://github.com/izayoijiichan/VgoSpringBone)|
-|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.23|18 Jul, 2026|[link](https://github.com/izayoijiichan/VGO)|
+|com.izayoi.vgospringbone|Izayoi Jiichan|GitHub|1.1.3|18 Dec, 2026|[link](https://github.com/izayoijiichan/VgoSpringBone)|
+|com.izayoi.univgo|Izayoi Jiichan|GitHub|2.5.25|18 Dec, 2026|[link](https://github.com/izayoijiichan/VGO)|
 
 ### Additional Packages
 
 |package name|owner|repository|version|release date|link|remarks|
 |:---|:---:|:---:|:---:|:---:|:---:|:---|
-|com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|1.7.0|18 Jan, 2024|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|lilToon|
+|com.izayoi.liltoon.shader.utility|Izayoi Jiichan|GitHub|2.3.4|30 Jun, 2025|[link](https://github.com/izayoijiichan/lilToonShaderUtility)|lilToon|
 |com.izayoi.nova.shader.utility|Izayoi Jiichan|GitHub|2.4.0|4 Nov, 2024|[link](https://github.com/izayoijiichan/NovaShaderUtility)|NOVA shader|
 |jp.co.cyberagent.nova|Cyber Agent|GitHub|2.4.0|8 Aug, 2024|[link](https://github.com/CyberAgentGameEntertainment/NovaShader)|NOVA shader|
-|jp.lilxyzw.liltoon|lilxyzw|GitHub|1.7.3|8 Aug, 2024|[link](https://github.com/lilxyzw/lilToon)|lilToon|
+|jp.lilxyzw.liltoon|lilxyzw|GitHub|2.3.4|25 Jul, 2025|[link](https://github.com/lilxyzw/lilToon)|lilToon|
 |com.vrmc.vrmshaders|vrm-c|GitHub|0.124.2|23 Jul, 2024|[link](https://github.com/vrm-c/UniVRM/tree/master/Assets/VRMShaders)|MToon|
 |com.unity.render-pipelines.universal|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0)|URP only|
 |com.unity.render-pipelines.high-definition|Unity Technologies|Unity Registry|14.0.0|17 Nov, 2021|[link](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@14.0)|HDRP only|
@@ -40,7 +40,6 @@ If you are using Unity 2021.1.28f1 or lower.
 |LilToonShader.Utility|com.izayoi.liltoon.shader.utility|lilToon shader utility|*|*|
 |MToon|com.vrmc.vrmshaders|MToon shader utility|*|*|
 |MToon.Editor|com.vrmc.vrmshaders|MToon shader setting utility|-|-|
-|NewtonVgo|com.izayoi.univgo|for Newton.JSON vgo program|*|*|
 |Nova|jp.co.cyberagent.nova|NOVA shader utility|-|-|
 |Nova.Editor|jp.co.cyberagent.nova|NOVA shader setting utility|-|-|
 |NovaShader.Utility|com.izayoi.nova.shader.utility|NOVA shader utility|*|*|
